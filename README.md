@@ -1,16 +1,46 @@
-# React + Vite
+# FileSure – Company Story
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dashboard that turns raw company filings into an
+easy-to-understand financial story.
 
-Currently, two official plugins are available:
+## Live Demo
+https://filesure-assignment-project.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Year-by-year company timeline
+- Revenue and profit trends
+- Financial summary cards
+- Data quality checks
+- JSON input testing
+- Responsive mobile and desktop layout
 
-## React Compiler
+## Tech Stack
+- React
+- Vite
+- Tailwind CSS
+- Recharts
+- Vitest
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run Locally
 
-## Expanding the ESLint configuration
+npm install
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Testing
+
+npm test
+
+## Production Build
+
+npm run build
+
+## Project Structure
+- src/components – Dashboard components
+- src/engine – Validation and financial analysis
+- src/data – Filing data and test presets
+- ai-chats – AI conversation exports
+
+## AI Usage
+AI tools were used during development, testing
+and code review. The conversations are included
+in the ai-chats folder.
